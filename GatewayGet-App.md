@@ -2,6 +2,8 @@ The GatewayGet App, is a front-end web application designed in angularjs. The ap
 
 ![](https://github.com/tdjohnson07/dailyfantasylineuppicker/blob/master/2018-01-18_10-17-13.png)
 
+[App link](https://github.com/tdjohnson07/dailyfantasylineuppicker/blob/master/public/views/index.html)
+
 
 
 
