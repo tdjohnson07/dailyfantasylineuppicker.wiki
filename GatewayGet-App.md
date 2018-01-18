@@ -1,4 +1,4 @@
-The GatewayGet App, is a front-end web application designed in angularjs. The application connects to the GFS legacy to view data that we can pull back into maps using the stored procedure "GatewayGet". 
+The GatewayGet App, is a front-end web application designed in angularjs. The application connects to the GFS Legacy API to view data that we can pull back into maps using the stored procedure "GatewayGet". 
 
 To access the application, copy this link in your Chrome browser file:///G:/Edi/Mapping/SourceMaps/JOHNTREN/Training/GateWayGetApp/Index.html#!/
 
